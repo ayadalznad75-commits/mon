@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Love Page</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background-color: pink;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Arial, sans-serif;
+    }
+
+    .container {
+        text-align: center;
+        color: white;
+    }
+
+    img {
+        width: 200px;
+        border-radius: 15px;
+        margin-bottom: 20px;
+    }
+
+    h2 {
+        margin-bottom: 20px;
+    }
+
+    button {
+        display: block;
+        margin: 10px auto;
+        padding: 10px 30px;
+        font-size: 18px;
+        border: none;
+        border-radius: 20px;
+        background-color: white;
+        color: hotpink;
+        cursor: pointer;
+        width: 200px;
+    }
+
+    button:hover {
+        background-color: #ffe6f0;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <img src="cat2.jpg" alt="My Photo">
+    <h2>كم نسبة حبك لي؟ 💖</h2>
+
+    <button onclick="wrongChoice()">80 من 100</button>
+    <button onclick="wrongChoice()">40 من 100</button>
+    <button onclick="wrongChoice()">0 من 100</button>
+
+    <button onclick="rightChoice()">100 من 100</button>
+</div>
+
+<script>
+    function wrongChoice() {
+        alert("❌ لا يمكن اختيار إلا 100");
+    }
+
+    function rightChoice() {
+        window.location.href = "choice.html";
+    }
+</script>
+
+</body>
+</html>

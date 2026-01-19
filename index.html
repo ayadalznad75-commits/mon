@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hello Page</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background-color: pink;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Arial, sans-serif;
+    }
+
+    .container {
+        text-align: center;
+    }
+
+    img {
+        width: 200px;
+        border-radius: 15px;
+        margin-bottom: 20px;
+    }
+
+    .typing {
+        font-size: 50px;
+        color: white;
+        white-space: nowrap;
+        overflow: hidden;
+        border-right: 3px solid white;
+        width: 0;
+        margin: auto;
+        animation: typing 2s steps(5) forwards, blink 0.7s infinite;
+    }
+
+    @keyframes typing {
+        from { width: 0; }
+        to { width: 5ch; }
+    }
+
+    @keyframes blink {
+        50% { border-color: transparent; }
+    }
+
+    button {
+        margin-top: 30px;
+        padding: 12px 40px;
+        font-size: 20px;
+        border: none;
+        border-radius: 25px;
+        background-color: white;
+        color: hotpink;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #ffe6f0;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <img src="cat1.jpg" alt="My Photo">
+    <div class="typing">Hello</div>
+
+    <br>
+    <button onclick="goNext()">Hello</button>
+</div>
+
+<script>
+    function goNext() {
+        window.location.href = "love.html";
+    }
+</script>
+
+</body>
+</html>

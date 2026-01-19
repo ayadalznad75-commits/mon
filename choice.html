@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Choice Page</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background-color: pink;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Arial, sans-serif;
+        overflow: hidden;
+    }
+
+    .container {
+        text-align: center;
+        color: white;
+        z-index: 2;
+    }
+
+    img {
+        width: 200px;
+        border-radius: 15px;
+        margin-bottom: 20px;
+    }
+
+    h2 {
+        margin-bottom: 20px;
+    }
+
+    button {
+        margin: 10px;
+        padding: 10px 25px;
+        font-size: 18px;
+        border: none;
+        border-radius: 20px;
+        background-color: white;
+        color: hotpink;
+        cursor: pointer;
+    }
+
+    .heart {
+        position: absolute;
+        top: -50px;
+        font-size: 30px;
+        animation: fall linear forwards;
+        z-index: 1;
+    }
+
+    @keyframes fall {
+        to {
+            transform: translateY(110vh);
+            opacity: 0;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <img src="cat3.jpg" alt="My Photo">
+    <h2>هل اخترتي 100 بقناعة؟ 💖</h2>
+
+    <button onclick="rainHearts('pink')">بقناعة</button>
+    <button onclick="rainHearts('broken')">بدون قناعة</button>
+</div>
+
+<script>
+    function rainHearts(type) {
+        for (let i = 0; i < 40; i++) {
+            createHeart(type);
+        }
+    }
+
+    function createHeart(type) {
+        const heart = document.createElement("div");
+        heart.classList.add("heart");
+
+        if (type === "pink") {
+            heart.innerHTML = "💗";
+        } else {
+            heart.innerHTML = "💔";
+        }
+
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDuration = (2 + Math.random() * 3) + "s";
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 5000);
+    }
+</script>
+
+</body>
+</html>
